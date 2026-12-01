@@ -14,7 +14,7 @@
 
 ## About Me
 
-I am a self-taught software developer based in Mombasa, Kenya. Since 2024 I have been building project-based web applications, backend systems, database-driven tools, an Android app and AI-integrated applications.
+I am a software developer based in Mombasa, Kenya, focused on building practical web applications, backend systems, database-driven platforms, Android applications and AI-integrated solutions. Since 2024, I have developed hands-on experience through independent software projects, continuous technical learning and practical implementation. I enjoy solving real-world problems through thoughtful system design, clean backend architecture and usable digital experiences.
 
 I start with the problem: who is affected, what they need, and what the simplest solid system looks like. Then I design the data, build the backend, connect the interface, test and improve.
 
