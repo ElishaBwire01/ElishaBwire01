@@ -164,16 +164,33 @@ A unified school platform concept bringing together student records, attendance,
 
 ---
 
-### 🔐 AI Cybersecurity Dashboard
+### 🔐 AI Cybersecurity Dashboard & Agentic Penetration-Testing Lab
 
-**Stack:** Python · Django · Ollama | **Status:** 🚧 In development | **Repository:** [cybersecurity-dashboard](https://github.com/ElishaBwire01/cybersecurity-dashboard)
+**Stack:** HTML · CSS · JavaScript · Ollama · Local LLMs · Agentic AI | **Status:** 🚧 Experimental prototype and learning environment | **Repository:** [cybersecurity-dashboard](https://github.com/ElishaBwire01/cybersecurity-dashboard)
 
-An AI-assisted dashboard for analysing files, URLs and conversations using models run through Ollama. It is a learning and exploration project, not a professional-grade security product.
+An AI-assisted cybersecurity learning environment designed to make penetration-testing concepts observable, interactive and repeatable through isolated, deliberately controlled simulations. The project explores locally hosted Large Language Models (LLMs), orchestrated through Ollama, as an agentic reasoning and workflow-coordination layer. The intended system guides learners through security assessment objectives, interprets simulated tool output, correlates technical findings and explains the transition from reconnaissance to vulnerability validation and remediation.
 
-<!-- Add a screenshot once saved: <img src="assets/projects/cybersecurity-dashboard/cybersecurity-dashboard-home.png" alt="AI Cybersecurity Dashboard" width="100%"> -->
+**Technical Architecture and Learning Domains**
+
+- **Local Agentic AI Orchestration:** Exploration of local model inference, task decomposition, contextual reasoning, tool-selection workflows, structured outputs and multi-stage agent coordination. The objective is to keep model inference, lab artefacts and analytical workflows under local control wherever practical.
+- **Offensive Security Assessment Lifecycle:** Practical study of reconnaissance, attack-surface mapping, asset discovery, service enumeration, vulnerability identification, exploitability assessment, proof-of-concept validation and post-exploitation impact analysis within authorised laboratory environments.
+- **Penetration-Testing Toolchain Familiarisation:** Guided exploration of security utilities and their operational roles, including Nmap for network discovery, Wireshark for packet inspection, Burp Suite and OWASP ZAP for web application security testing, and Metasploit for controlled exploit-framework demonstrations. Tool integrations remain subject to implementation and verification.
+- **Vulnerability Emulation and Exploit Simulation:** Reproduction of selected vulnerability classes against intentionally vulnerable lab targets, allowing learners to examine attack vectors, request-response behaviour, exploit preconditions, payload effects, privilege boundaries and observable system impact without exposing production infrastructure.
+- **Attack-Path Analysis and Threat Modelling:** Examination of attack surfaces, trust boundaries, exposed services, misconfigurations, threat vectors and potential compromise paths, with emphasis on understanding the underlying security failure rather than simply executing tools.
+- **Defensive Security and Remediation:** Correlation of simulated findings with risk context, evidence, mitigation strategies, secure configuration practices, detection opportunities and incident-response considerations.
+- **Security Telemetry and Explainability:** Intended capture of exercise context, tool invocations, execution results, agent-generated analysis, findings and remediation notes to support reproducible learning and technical review.
+
+**Sandboxing, Safety and Execution Boundaries**
+
+The intended practical environment uses deliberately provisioned targets such as local containers, isolated virtual machines, CTF applications and explicitly authorised lab assets. Exploitation demonstrations are restricted to these controlled environments. The project is intended for cybersecurity education, defensive engineering awareness and ethical penetration-testing practice—not unauthorised scanning, exploitation, persistence or access to third-party systems.
+
+**Development Status and Engineering Objectives**
+
+This is an experimental project. Local agent orchestration, sandbox provisioning, tool adapters, vulnerability scenarios, execution controls and evidence pipelines must be considered planned or experimental until their implementation and behaviour are verified. The engineering objective is to develop a practical environment in which learners can understand how penetration-testing tools operate, observe simulated exploitation sequences, interpret security findings and connect offensive techniques with defensive countermeasures.
+
+<!-- Add a screenshot once saved: <img src="assets/projects/cybersecurity-dashboard/cybersecurity-dashboard-home.png" alt="AI Cybersecurity Dashboard and isolated penetration-testing learning environment" width="100%"> -->
 
 ---
-
 ### 🤖 AI Explainer Chat
 
 **Stack:** HTML · CSS · JavaScript · external AI API | **Status:** ✅ Live | **Links:** [Live demo](https://elisha-ai-explainer.vercel.app/) · [Repository](https://github.com/ElishaBwire01/ai-explainer-chat)
